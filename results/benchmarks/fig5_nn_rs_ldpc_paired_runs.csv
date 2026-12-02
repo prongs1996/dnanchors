@@ -1,0 +1,61 @@
+panel,ecc_code,algorithm,source_suite,run,without_anchors_cov,with_anchors_cov,diff_without_minus_with,relative_reduction_pct,without_anchors_recovered,with_anchors_recovered
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,1,11.0,8.0,3.0,27.2727,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,2,11.0,8.0,3.0,27.2727,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,3,9.0,8.0,1.0,11.1111,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,4,9.0,8.0,1.0,11.1111,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,5,11.0,9.0,2.0,18.1818,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,6,11.0,7.0,4.0,36.3636,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,7,11.0,7.0,4.0,36.3636,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,8,9.0,8.0,1.0,11.1111,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,9,12.0,7.0,5.0,41.6667,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,10,10.0,7.0,3.0,30.0,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,1,11.0,8.0,3.0,27.2727,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,2,14.0,10.0,4.0,28.5714,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,3,14.0,9.0,5.0,35.7143,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,4,12.0,9.0,3.0,25.0,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,5,14.0,8.0,6.0,42.8571,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,6,12.0,9.0,3.0,25.0,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,7,16.0,8.0,8.0,50.0,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,8,13.0,9.0,4.0,30.7692,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,9,14.0,10.0,4.0,28.5714,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,10,13.0,10.0,3.0,23.0769,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,1,13.0,8.0,5.0,38.4615,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,2,17.0,10.0,7.0,41.1765,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,3,17.0,9.0,8.0,47.0588,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,4,13.0,9.0,4.0,30.7692,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,5,14.0,8.0,6.0,42.8571,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,6,14.0,9.0,5.0,35.7143,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,7,16.0,10.0,6.0,37.5,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,8,13.0,9.0,4.0,30.7692,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,9,15.0,10.0,5.0,33.3333,1/1,1/1
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,10,13.0,10.0,3.0,23.0769,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,1,12.0,8.0,4.0,33.3333,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,2,12.0,9.0,3.0,25.0,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,3,11.0,8.0,3.0,27.2727,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,4,11.0,9.0,2.0,18.1818,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,5,11.0,9.0,2.0,18.1818,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,6,12.0,10.0,2.0,16.6667,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,7,10.0,11.0,-1.0,-10.0,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,8,11.0,9.0,2.0,18.1818,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,9,12.0,9.0,3.0,25.0,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,10,12.0,8.0,4.0,33.3333,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,1,21.0,10.0,11.0,52.381,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,2,15.0,13.0,2.0,13.3333,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,3,14.0,11.0,3.0,21.4286,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,4,14.0,10.0,4.0,28.5714,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,5,20.0,15.0,5.0,25.0,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,6,14.0,12.0,2.0,14.2857,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,7,16.0,13.0,3.0,18.75,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,8,14.0,13.0,1.0,7.1429,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,9,19.0,11.0,8.0,42.1053,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,10,15.0,12.0,3.0,20.0,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,1,29.0,10.0,19.0,65.5172,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,2,16.0,13.0,3.0,18.75,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,3,14.0,11.0,3.0,21.4286,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,4,15.0,10.0,5.0,33.3333,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,5,21.0,15.0,6.0,28.5714,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,6,23.0,14.0,9.0,39.1304,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,7,16.0,13.0,3.0,18.75,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,8,14.0,13.0,1.0,7.1429,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,9,31.0,12.0,19.0,61.2903,1/1,1/1
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,10,15.0,12.0,3.0,20.0,1/1,1/1

@@ -1,0 +1,33 @@
+{
+  "real_original": {
+    "without-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 5.0,
+      "sample_sd_across_run_means": 0.6666666666666666
+    },
+    "with-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 4.8,
+      "sample_sd_across_run_means": 0.6324555320336759
+    },
+    "paired_difference": {
+      "complete_pairs": 10,
+      "mean_without_minus_with": 0.2,
+      "relative_reduction_pct": 4.0000000000000036,
+      "bootstrap_95pct_ci": [
+        -0.3,
+        0.6
+      ],
+      "scope": "Paired Real Wet-Lab Coset-Replay randomized read-order variation (LDPC equal-budget design)"
+    },
+    "all_requested_searches_finished": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "real_original": {
+    "without-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 28.1,
+      "sample_sd_across_run_means": 2.998147576235848
+    },
+    "with-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 17.0,
+      "sample_sd_across_run_means": 1.0540925533894598
+    },
+    "paired_difference": {
+      "complete_pairs": 10,
+      "mean_without_minus_with": 11.1,
+      "relative_reduction_pct": 39.501779359430614,
+      "bootstrap_95pct_ci": [
+        9.3,
+        13.0
+      ],
+      "scope": "Paired Real Wet-Lab randomized read-order variation (RS equal-budget design)"
+    },
+    "all_requested_searches_finished": true
+  }
+}

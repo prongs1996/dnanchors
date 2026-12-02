@@ -1,0 +1,7 @@
+panel,ecc_code,algorithm,source_suite,n_paired_runs,without_anchors_mean_cov,without_anchors_sd,without_anchors_min_cov,without_anchors_median_cov,without_anchors_max_cov,with_anchors_mean_cov,with_anchors_sd,with_anchors_min_cov,with_anchors_median_cov,with_anchors_max_cov,mean_diff_without_minus_with,paired_diff_sd,relative_reduction_pct,bootstrap_95pct_ci_low,bootstrap_95pct_ci_high,anchors_wins,ties,without_anchors_wins,recovery_rate
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",BBS,rs_nn_bbs,10,10.4,1.074968,9.0,11.0,12.0,7.7,0.674949,7.0,8.0,9.0,2.7,1.418136,25.9615,1.9,3.5,10,0,0,10/10
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,rs_nn_ensemble,10,13.3,1.418136,11.0,13.5,16.0,9.0,0.816497,8.0,9.0,10.0,4.3,1.636392,32.3308,3.5,5.4,10,0,0,10/10
+a,"Reed-Solomon (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,rs_nn_nwa,10,14.5,1.649916,13.0,14.0,17.0,9.2,0.788811,8.0,9.0,10.0,5.3,1.494434,36.5517,4.5,6.2,10,0,0,10/10
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",BBS,ldpc_nn_bbs,10,11.4,0.699206,10.0,11.5,12.0,9.0,0.942809,8.0,9.0,11.0,2.4,1.429841,21.0526,1.5,3.1,9,0,1,10/10
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",Ensemble,ldpc_nn_ensemble,10,16.2,2.740641,14.0,15.0,21.0,12.0,1.563472,10.0,12.0,15.0,4.2,3.084009,25.9259,2.6,6.2,10,0,0,10/10
+b,"Fixed Long-Block IRA LDPC (Seq2seqRNN-176, ~5.73% edit rate)",POA / NWA,ldpc_nn_nwa,10,19.4,6.345602,14.0,16.0,31.0,12.3,1.636392,10.0,12.5,15.0,7.1,6.640783,36.5979,3.5,11.4,10,0,0,10/10

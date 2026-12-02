@@ -1,0 +1,27 @@
+{
+  "anchor": {
+    "sequence": "CTCTGGAA",
+    "length_nt": 8,
+    "zero_based_payload_offset": 84,
+    "gc_pct": 50.0,
+    "prefix_suffix_disjoint": true
+  },
+  "primers_20nt": {
+    "rs_without_anchors": {
+      "forward": "ATGCGCTGTATGTAACGACC",
+      "reverse": "GCGACATGATGGCCACTTAT"
+    },
+    "rs_with_anchors": {
+      "forward": "ATTACGACCGAACCTATGCG",
+      "reverse": "ACCGGCTAATTGACCTAACG"
+    },
+    "ldpc_without_anchors": {
+      "forward": "GTTGCGAACAAGCCGATGAT",
+      "reverse": "GTAATACGCGACTTAAGCCG"
+    },
+    "ldpc_with_anchors": {
+      "forward": "AGCTAACCTGCACCGATTGT",
+      "reverse": "GGTATCTACCGCCTGAACAT"
+    }
+  }
+}

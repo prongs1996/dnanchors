@@ -1,0 +1,17 @@
+# Core numerical & coding stack
+numpy>=1.24,<3
+scipy>=1.10
+reedsolo>=1.7.0
+ldpc>=2.4.0
+
+# Trace reconstruction & edit distance
+python-Levenshtein>=0.25.0
+pyspoa>=0.0.8
+
+# Neural wet-lab simulator (Seq2seqRNN-176)
+torch>=2.1.0
+PyYAML>=6.0
+
+# Plotting & image I/O
+matplotlib>=3.7
+Pillow>=10.0

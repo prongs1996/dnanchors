@@ -1,0 +1,24 @@
+model_name: Seq2seqRNN
+output_dir: simulator/results/ms_nano_176/Seq2seqRNN
+dataset_root: simulator/data/Microsoft_Nanopore_176
+train_path: simulator/data/Microsoft_Nanopore_176/train.json
+valid_path: simulator/data/Microsoft_Nanopore_176/valid.json
+test_path: simulator/data/Microsoft_Nanopore_176/test.json
+dataset_class: S2sDataset
+vocab_size: 8
+d_model: 128
+model_args:
+  vocab_size: 8
+  hidden_size: 128
+  enc_rnn_layer: 1
+  dec_rnn_layer: 1
+  bi_enc: true
+EPOCH: 30
+batch_size: 512
+LR: 0.001
+WEIGHT_DECAY: 0.001
+grad_clip: 1.0
+ignore_pad_index: True
+seed: 10
+generation_coverage: 5
+generate_bs: 128

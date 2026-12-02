@@ -1,0 +1,447 @@
+{
+  "Srinivasavaradhan et al. (Nanopore, 110 bp)": {
+    "n_clusters": 500,
+    "strand_len": 110,
+    "mean_read_edit_rate_pct": 5.87,
+    "algorithms": {
+      "bma": {
+        "without": {
+          "hamming_acc_pct": 89.4608,
+          "base_acc_pct": 98.951,
+          "full_acc_pct": 99.14,
+          "exact_pct": 64.4,
+          "ms_per_cluster": 0.345
+        },
+        "with": {
+          "hamming_acc_pct": 94.6529,
+          "base_acc_pct": 99.2118,
+          "full_acc_pct": 99.2691,
+          "exact_pct": 68.8,
+          "ms_per_cluster": 0.426
+        }
+      },
+      "dbma": {
+        "without": {
+          "hamming_acc_pct": 94.1902,
+          "base_acc_pct": 99.1157,
+          "full_acc_pct": 99.1273,
+          "exact_pct": 64.2,
+          "ms_per_cluster": 0.688
+        },
+        "with": {
+          "hamming_acc_pct": 96.9941,
+          "base_acc_pct": 99.1863,
+          "full_acc_pct": 99.2455,
+          "exact_pct": 66.8,
+          "ms_per_cluster": 0.734
+        }
+      },
+      "poa": {
+        "without": {
+          "hamming_acc_pct": 97.0843,
+          "base_acc_pct": 99.7216,
+          "full_acc_pct": 99.7636,
+          "exact_pct": 85.8,
+          "ms_per_cluster": 0.473
+        },
+        "with": {
+          "hamming_acc_pct": 98.7118,
+          "base_acc_pct": 99.7804,
+          "full_acc_pct": 99.7964,
+          "exact_pct": 88.0,
+          "ms_per_cluster": 0.49
+        }
+      },
+      "ensemble": {
+        "without": {
+          "hamming_acc_pct": 97.749,
+          "base_acc_pct": 99.7627,
+          "full_acc_pct": 99.7982,
+          "exact_pct": 88.2,
+          "ms_per_cluster": 1.205
+        },
+        "with": {
+          "hamming_acc_pct": 98.8216,
+          "base_acc_pct": 99.8098,
+          "full_acc_pct": 99.8236,
+          "exact_pct": 90.0,
+          "ms_per_cluster": 1.11
+        }
+      },
+      "bbs": {
+        "without": {
+          "hamming_acc_pct": 99.2706,
+          "base_acc_pct": 99.9157,
+          "valid_only_acc_pct": 99.9236,
+          "exact_pct": 95.6,
+          "invalid_pct": 0.0,
+          "ms_per_cluster": 2.447
+        },
+        "with": {
+          "hamming_acc_pct": 99.5765,
+          "base_acc_pct": 99.7431,
+          "valid_only_acc_pct": 99.9472,
+          "exact_pct": 96.6,
+          "invalid_pct": 0.2,
+          "ms_per_cluster": 1.951
+        }
+      }
+    }
+  },
+  "Chandak et al. (Nanopore, 108 bp)": {
+    "n_clusters": 500,
+    "strand_len": 108,
+    "mean_read_edit_rate_pct": 9.79,
+    "algorithms": {
+      "bma": {
+        "without": {
+          "hamming_acc_pct": 73.978,
+          "base_acc_pct": 96.598,
+          "full_acc_pct": 97.0574,
+          "exact_pct": 27.4,
+          "ms_per_cluster": 0.555
+        },
+        "with": {
+          "hamming_acc_pct": 86.102,
+          "base_acc_pct": 97.514,
+          "full_acc_pct": 97.6963,
+          "exact_pct": 32.0,
+          "ms_per_cluster": 0.673
+        }
+      },
+      "dbma": {
+        "without": {
+          "hamming_acc_pct": 84.454,
+          "base_acc_pct": 97.454,
+          "full_acc_pct": 97.4889,
+          "exact_pct": 29.6,
+          "ms_per_cluster": 1.082
+        },
+        "with": {
+          "hamming_acc_pct": 91.58,
+          "base_acc_pct": 97.686,
+          "full_acc_pct": 97.8574,
+          "exact_pct": 33.0,
+          "ms_per_cluster": 1.098
+        }
+      },
+      "poa": {
+        "without": {
+          "hamming_acc_pct": 89.944,
+          "base_acc_pct": 99.046,
+          "full_acc_pct": 99.1889,
+          "exact_pct": 59.2,
+          "ms_per_cluster": 0.51
+        },
+        "with": {
+          "hamming_acc_pct": 95.54,
+          "base_acc_pct": 99.198,
+          "full_acc_pct": 99.2556,
+          "exact_pct": 63.0,
+          "ms_per_cluster": 0.591
+        }
+      },
+      "ensemble": {
+        "without": {
+          "hamming_acc_pct": 91.864,
+          "base_acc_pct": 99.202,
+          "full_acc_pct": 99.3111,
+          "exact_pct": 64.6,
+          "ms_per_cluster": 1.651
+        },
+        "with": {
+          "hamming_acc_pct": 96.556,
+          "base_acc_pct": 99.338,
+          "full_acc_pct": 99.3852,
+          "exact_pct": 69.0,
+          "ms_per_cluster": 1.522
+        }
+      },
+      "bbs": {
+        "without": {
+          "hamming_acc_pct": 94.26,
+          "base_acc_pct": 98.792,
+          "valid_only_acc_pct": 99.3009,
+          "exact_pct": 74.0,
+          "invalid_pct": 0.4,
+          "ms_per_cluster": 2.548
+        },
+        "with": {
+          "hamming_acc_pct": 98.236,
+          "base_acc_pct": 99.432,
+          "valid_only_acc_pct": 99.6586,
+          "exact_pct": 81.4,
+          "invalid_pct": 0.2,
+          "ms_per_cluster": 2.311
+        }
+      }
+    }
+  },
+  "DNAformer (Nanopore, 140 bp)": {
+    "n_clusters": 500,
+    "strand_len": 140,
+    "mean_read_edit_rate_pct": 3.67,
+    "algorithms": {
+      "bma": {
+        "without": {
+          "hamming_acc_pct": 98.3667,
+          "base_acc_pct": 99.8682,
+          "full_acc_pct": 99.88,
+          "exact_pct": 92.2,
+          "ms_per_cluster": 0.328
+        },
+        "with": {
+          "hamming_acc_pct": 99.0545,
+          "base_acc_pct": 99.8727,
+          "full_acc_pct": 99.88,
+          "exact_pct": 91.8,
+          "ms_per_cluster": 0.371
+        }
+      },
+      "dbma": {
+        "without": {
+          "hamming_acc_pct": 99.2076,
+          "base_acc_pct": 99.8833,
+          "full_acc_pct": 99.8757,
+          "exact_pct": 91.8,
+          "ms_per_cluster": 0.648
+        },
+        "with": {
+          "hamming_acc_pct": 99.5545,
+          "base_acc_pct": 99.8864,
+          "full_acc_pct": 99.8929,
+          "exact_pct": 92.4,
+          "ms_per_cluster": 0.671
+        }
+      },
+      "poa": {
+        "without": {
+          "hamming_acc_pct": 99.5121,
+          "base_acc_pct": 99.9455,
+          "full_acc_pct": 99.9471,
+          "exact_pct": 95.4,
+          "ms_per_cluster": 0.629
+        },
+        "with": {
+          "hamming_acc_pct": 99.8364,
+          "base_acc_pct": 99.953,
+          "full_acc_pct": 99.9557,
+          "exact_pct": 96.2,
+          "ms_per_cluster": 0.541
+        }
+      },
+      "ensemble": {
+        "without": {
+          "hamming_acc_pct": 99.7424,
+          "base_acc_pct": 99.9682,
+          "full_acc_pct": 99.9686,
+          "exact_pct": 97.2,
+          "ms_per_cluster": 1.302
+        },
+        "with": {
+          "hamming_acc_pct": 99.903,
+          "base_acc_pct": 99.9727,
+          "full_acc_pct": 99.9743,
+          "exact_pct": 97.8,
+          "ms_per_cluster": 1.161
+        }
+      },
+      "bbs": {
+        "without": {
+          "hamming_acc_pct": 99.9909,
+          "base_acc_pct": 99.9909,
+          "valid_only_acc_pct": 99.9914,
+          "exact_pct": 99.0,
+          "invalid_pct": 0.0,
+          "ms_per_cluster": 2.75
+        },
+        "with": {
+          "hamming_acc_pct": 99.9924,
+          "base_acc_pct": 99.9924,
+          "valid_only_acc_pct": 99.9929,
+          "exact_pct": 99.2,
+          "invalid_pct": 0.0,
+          "ms_per_cluster": 1.998
+        }
+      }
+    }
+  },
+  "Our Wet-Lab RS (Nanopore, 176 bp)": {
+    "n_clusters": 255,
+    "strand_len": 176,
+    "mean_read_edit_rate_pct": 9.74,
+    "algorithms": {
+      "bma": {
+        "without": {
+          "hamming_acc_pct": 64.1433,
+          "base_acc_pct": 96.1905,
+          "full_acc_pct": 96.6043,
+          "exact_pct": 9.0196,
+          "ms_per_cluster": 0.939
+        },
+        "with": {
+          "hamming_acc_pct": 82.4206,
+          "base_acc_pct": 97.3436,
+          "full_acc_pct": 97.4599,
+          "exact_pct": 17.6471,
+          "ms_per_cluster": 1.036
+        }
+      },
+      "dbma": {
+        "without": {
+          "hamming_acc_pct": 77.8105,
+          "base_acc_pct": 97.1732,
+          "full_acc_pct": 97.1925,
+          "exact_pct": 10.5882,
+          "ms_per_cluster": 1.897
+        },
+        "with": {
+          "hamming_acc_pct": 91.3119,
+          "base_acc_pct": 97.8945,
+          "full_acc_pct": 97.9902,
+          "exact_pct": 20.3922,
+          "ms_per_cluster": 1.819
+        }
+      },
+      "poa": {
+        "without": {
+          "hamming_acc_pct": 88.5808,
+          "base_acc_pct": 99.0756,
+          "full_acc_pct": 99.18,
+          "exact_pct": 41.9608,
+          "ms_per_cluster": 1.006
+        },
+        "with": {
+          "hamming_acc_pct": 95.8123,
+          "base_acc_pct": 99.225,
+          "full_acc_pct": 99.2602,
+          "exact_pct": 48.6275,
+          "ms_per_cluster": 0.954
+        }
+      },
+      "ensemble": {
+        "without": {
+          "hamming_acc_pct": 89.085,
+          "base_acc_pct": 99.1106,
+          "full_acc_pct": 99.209,
+          "exact_pct": 43.1373,
+          "ms_per_cluster": 2.928
+        },
+        "with": {
+          "hamming_acc_pct": 96.1531,
+          "base_acc_pct": 99.2694,
+          "full_acc_pct": 99.3026,
+          "exact_pct": 50.9804,
+          "ms_per_cluster": 2.569
+        }
+      },
+      "bbs": {
+        "without": {
+          "hamming_acc_pct": 87.9855,
+          "base_acc_pct": 94.1783,
+          "valid_only_acc_pct": 98.9268,
+          "exact_pct": 58.0392,
+          "invalid_pct": 4.7059,
+          "ms_per_cluster": 4.398
+        },
+        "with": {
+          "hamming_acc_pct": 96.1485,
+          "base_acc_pct": 97.7918,
+          "valid_only_acc_pct": 99.3798,
+          "exact_pct": 67.0588,
+          "invalid_pct": 1.5686,
+          "ms_per_cluster": 4.003
+        }
+      }
+    }
+  },
+  "Seq2seqRNN-176 (Simulated, 176 bp)": {
+    "n_clusters": 255,
+    "strand_len": 176,
+    "mean_read_edit_rate_pct": 5.82,
+    "algorithms": {
+      "bma": {
+        "without": {
+          "hamming_acc_pct": 84.7876,
+          "base_acc_pct": 98.9169,
+          "full_acc_pct": 99.0753,
+          "exact_pct": 53.7255,
+          "ms_per_cluster": 0.637
+        },
+        "with": {
+          "hamming_acc_pct": 91.2558,
+          "base_acc_pct": 99.225,
+          "full_acc_pct": 99.2558,
+          "exact_pct": 52.549,
+          "ms_per_cluster": 0.705
+        }
+      },
+      "dbma": {
+        "without": {
+          "hamming_acc_pct": 92.2759,
+          "base_acc_pct": 99.1923,
+          "full_acc_pct": 99.1979,
+          "exact_pct": 54.5098,
+          "ms_per_cluster": 1.249
+        },
+        "with": {
+          "hamming_acc_pct": 95.838,
+          "base_acc_pct": 99.267,
+          "full_acc_pct": 99.3004,
+          "exact_pct": 53.3333,
+          "ms_per_cluster": 1.252
+        }
+      },
+      "poa": {
+        "without": {
+          "hamming_acc_pct": 95.4972,
+          "base_acc_pct": 99.7222,
+          "full_acc_pct": 99.766,
+          "exact_pct": 81.9608,
+          "ms_per_cluster": 0.962
+        },
+        "with": {
+          "hamming_acc_pct": 97.8221,
+          "base_acc_pct": 99.7572,
+          "full_acc_pct": 99.7683,
+          "exact_pct": 81.1765,
+          "ms_per_cluster": 0.873
+        }
+      },
+      "ensemble": {
+        "without": {
+          "hamming_acc_pct": 95.8754,
+          "base_acc_pct": 99.7502,
+          "full_acc_pct": 99.7906,
+          "exact_pct": 82.3529,
+          "ms_per_cluster": 2.27
+        },
+        "with": {
+          "hamming_acc_pct": 97.9178,
+          "base_acc_pct": 99.8063,
+          "full_acc_pct": 99.8151,
+          "exact_pct": 84.7059,
+          "ms_per_cluster": 1.979
+        }
+      },
+      "bbs": {
+        "without": {
+          "hamming_acc_pct": 96.4379,
+          "base_acc_pct": 99.0243,
+          "valid_only_acc_pct": 99.8405,
+          "exact_pct": 88.6275,
+          "invalid_pct": 0.7843,
+          "ms_per_cluster": 4.205
+        },
+        "with": {
+          "hamming_acc_pct": 99.071,
+          "base_acc_pct": 99.8833,
+          "valid_only_acc_pct": 99.8886,
+          "exact_pct": 91.7647,
+          "invalid_pct": 0.0,
+          "ms_per_cluster": 3.747
+        }
+      }
+    }
+  }
+}

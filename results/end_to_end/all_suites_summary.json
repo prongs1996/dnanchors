@@ -1,0 +1,1122 @@
+{
+  "real_matched_rs_bbs": {
+    "top_key": "real_matched",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 12.2,
+    "without_sd": 0.6324555320336759,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 9.8,
+    "with_sd": 0.7888106377466154,
+    "complete_pairs": 10,
+    "paired_diff": 2.4,
+    "rel_reduction_pct": 19.672131147540973,
+    "ci_95": [
+      1.7,
+      3.2
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        13.0,
+        9.0
+      ],
+      [
+        2,
+        13.0,
+        9.0
+      ],
+      [
+        3,
+        12.0,
+        9.0
+      ],
+      [
+        4,
+        12.0,
+        11.0
+      ],
+      [
+        5,
+        13.0,
+        9.0
+      ],
+      [
+        6,
+        12.0,
+        10.0
+      ],
+      [
+        7,
+        12.0,
+        11.0
+      ],
+      [
+        8,
+        11.0,
+        10.0
+      ],
+      [
+        9,
+        12.0,
+        10.0
+      ],
+      [
+        10,
+        12.0,
+        10.0
+      ]
+    ],
+    "group": "real_matched",
+    "codec": "RS",
+    "algorithm": "BBS"
+  },
+  "real_matched_rs_ensemble": {
+    "top_key": "real_matched",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 14.1,
+    "without_sd": 0.9944289260117531,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 11.2,
+    "with_sd": 0.9189365834726815,
+    "complete_pairs": 10,
+    "paired_diff": 2.9,
+    "rel_reduction_pct": 20.56737588652483,
+    "ci_95": [
+      2.3,
+      3.5
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        14.0,
+        11.0
+      ],
+      [
+        2,
+        14.0,
+        10.0
+      ],
+      [
+        3,
+        13.0,
+        12.0
+      ],
+      [
+        4,
+        14.0,
+        11.0
+      ],
+      [
+        5,
+        14.0,
+        11.0
+      ],
+      [
+        6,
+        16.0,
+        11.0
+      ],
+      [
+        7,
+        15.0,
+        12.0
+      ],
+      [
+        8,
+        13.0,
+        11.0
+      ],
+      [
+        9,
+        13.0,
+        10.0
+      ],
+      [
+        10,
+        15.0,
+        13.0
+      ]
+    ],
+    "group": "real_matched",
+    "codec": "RS",
+    "algorithm": "Ensemble"
+  },
+  "real_matched_ldpc_coset_bbs": {
+    "top_key": "real_matched",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 9.7,
+    "without_sd": 0.8232726023485646,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 8.3,
+    "with_sd": 0.8232726023485646,
+    "complete_pairs": 10,
+    "paired_diff": 1.4,
+    "rel_reduction_pct": 14.432989690721636,
+    "ci_95": [
+      0.6,
+      2.2
+    ],
+    "wins": 8,
+    "ties": 1,
+    "losses": 1,
+    "pairs": [
+      [
+        1,
+        10.0,
+        8.0
+      ],
+      [
+        2,
+        9.0,
+        8.0
+      ],
+      [
+        3,
+        10.0,
+        8.0
+      ],
+      [
+        4,
+        9.0,
+        10.0
+      ],
+      [
+        5,
+        10.0,
+        9.0
+      ],
+      [
+        6,
+        10.0,
+        8.0
+      ],
+      [
+        7,
+        10.0,
+        8.0
+      ],
+      [
+        8,
+        11.0,
+        7.0
+      ],
+      [
+        9,
+        10.0,
+        9.0
+      ],
+      [
+        10,
+        8.0,
+        8.0
+      ]
+    ],
+    "group": "real_matched",
+    "codec": "LDPC (coset)",
+    "algorithm": "BBS"
+  },
+  "real_matched_ldpc_coset_ensemble": {
+    "top_key": "real_matched",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 11.3,
+    "without_sd": 0.8232726023485646,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 10.1,
+    "with_sd": 1.286683937707919,
+    "complete_pairs": 10,
+    "paired_diff": 1.2,
+    "rel_reduction_pct": 10.619469026548682,
+    "ci_95": [
+      0.1,
+      2.2
+    ],
+    "wins": 7,
+    "ties": 2,
+    "losses": 1,
+    "pairs": [
+      [
+        1,
+        12.0,
+        11.0
+      ],
+      [
+        2,
+        12.0,
+        10.0
+      ],
+      [
+        3,
+        11.0,
+        9.0
+      ],
+      [
+        4,
+        10.0,
+        13.0
+      ],
+      [
+        5,
+        11.0,
+        11.0
+      ],
+      [
+        6,
+        12.0,
+        10.0
+      ],
+      [
+        7,
+        12.0,
+        9.0
+      ],
+      [
+        8,
+        11.0,
+        9.0
+      ],
+      [
+        9,
+        12.0,
+        9.0
+      ],
+      [
+        10,
+        10.0,
+        10.0
+      ]
+    ],
+    "group": "real_matched",
+    "codec": "LDPC (coset)",
+    "algorithm": "Ensemble"
+  },
+  "real_rs_bbs": {
+    "top_key": "real_original",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 17.3,
+    "without_sd": 1.1595018087284057,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 13.2,
+    "with_sd": 0.6324555320336759,
+    "complete_pairs": 10,
+    "paired_diff": 4.1,
+    "rel_reduction_pct": 23.699421965317924,
+    "ci_95": [
+      3.5,
+      4.6
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        17.0,
+        13.0
+      ],
+      [
+        2,
+        18.0,
+        14.0
+      ],
+      [
+        3,
+        17.0,
+        12.0
+      ],
+      [
+        4,
+        16.0,
+        13.0
+      ],
+      [
+        5,
+        15.0,
+        13.0
+      ],
+      [
+        6,
+        17.0,
+        13.0
+      ],
+      [
+        7,
+        18.0,
+        13.0
+      ],
+      [
+        8,
+        18.0,
+        14.0
+      ],
+      [
+        9,
+        19.0,
+        14.0
+      ],
+      [
+        10,
+        18.0,
+        13.0
+      ]
+    ],
+    "group": "real_original",
+    "codec": "RS",
+    "algorithm": "BBS"
+  },
+  "real_rs_ensemble": {
+    "top_key": "real_original",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 28.1,
+    "without_sd": 2.998147576235848,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 17.0,
+    "with_sd": 1.0540925533894598,
+    "complete_pairs": 10,
+    "paired_diff": 11.1,
+    "rel_reduction_pct": 39.501779359430614,
+    "ci_95": [
+      9.3,
+      13.0
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        26.0,
+        16.0
+      ],
+      [
+        2,
+        34.0,
+        17.0
+      ],
+      [
+        3,
+        30.0,
+        19.0
+      ],
+      [
+        4,
+        29.0,
+        16.0
+      ],
+      [
+        5,
+        24.0,
+        17.0
+      ],
+      [
+        6,
+        27.0,
+        17.0
+      ],
+      [
+        7,
+        28.0,
+        16.0
+      ],
+      [
+        8,
+        27.0,
+        18.0
+      ],
+      [
+        9,
+        25.0,
+        18.0
+      ],
+      [
+        10,
+        31.0,
+        16.0
+      ]
+    ],
+    "group": "real_original",
+    "codec": "RS",
+    "algorithm": "Ensemble"
+  },
+  "real_ldpc_coset_bbs": {
+    "top_key": "real_original",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 4.7,
+    "without_sd": 0.48304589153964794,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 4.9,
+    "with_sd": 0.5676462121975467,
+    "complete_pairs": 10,
+    "paired_diff": -0.2,
+    "rel_reduction_pct": -4.255319148936174,
+    "ci_95": [
+      -0.6,
+      0.2
+    ],
+    "wins": 1,
+    "ties": 6,
+    "losses": 3,
+    "pairs": [
+      [
+        1,
+        5.0,
+        5.0
+      ],
+      [
+        2,
+        5.0,
+        4.0
+      ],
+      [
+        3,
+        5.0,
+        5.0
+      ],
+      [
+        4,
+        4.0,
+        5.0
+      ],
+      [
+        5,
+        4.0,
+        5.0
+      ],
+      [
+        6,
+        4.0,
+        4.0
+      ],
+      [
+        7,
+        5.0,
+        5.0
+      ],
+      [
+        8,
+        5.0,
+        6.0
+      ],
+      [
+        9,
+        5.0,
+        5.0
+      ],
+      [
+        10,
+        5.0,
+        5.0
+      ]
+    ],
+    "group": "real_original",
+    "codec": "LDPC (coset)",
+    "algorithm": "BBS"
+  },
+  "real_ldpc_coset_ensemble": {
+    "top_key": "real_original",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 5.0,
+    "without_sd": 0.6666666666666666,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 4.8,
+    "with_sd": 0.6324555320336759,
+    "complete_pairs": 10,
+    "paired_diff": 0.2,
+    "rel_reduction_pct": 4.0000000000000036,
+    "ci_95": [
+      -0.3,
+      0.6
+    ],
+    "wins": 4,
+    "ties": 4,
+    "losses": 2,
+    "pairs": [
+      [
+        1,
+        6.0,
+        5.0
+      ],
+      [
+        2,
+        5.0,
+        4.0
+      ],
+      [
+        3,
+        5.0,
+        5.0
+      ],
+      [
+        4,
+        5.0,
+        5.0
+      ],
+      [
+        5,
+        4.0,
+        5.0
+      ],
+      [
+        6,
+        5.0,
+        4.0
+      ],
+      [
+        7,
+        4.0,
+        5.0
+      ],
+      [
+        8,
+        6.0,
+        6.0
+      ],
+      [
+        9,
+        5.0,
+        4.0
+      ],
+      [
+        10,
+        5.0,
+        5.0
+      ]
+    ],
+    "group": "real_original",
+    "codec": "LDPC (coset)",
+    "algorithm": "Ensemble"
+  },
+  "rs_nn_bbs": {
+    "top_key": "ms_nano_176_rnn",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 10.4,
+    "without_sd": 1.0749676997731399,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 7.7,
+    "with_sd": 0.6749485577105528,
+    "complete_pairs": 10,
+    "paired_diff": 2.7,
+    "rel_reduction_pct": 25.96153846153846,
+    "ci_95": [
+      1.9,
+      3.5
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        11.0,
+        8.0
+      ],
+      [
+        2,
+        11.0,
+        8.0
+      ],
+      [
+        3,
+        9.0,
+        8.0
+      ],
+      [
+        4,
+        9.0,
+        8.0
+      ],
+      [
+        5,
+        11.0,
+        9.0
+      ],
+      [
+        6,
+        11.0,
+        7.0
+      ],
+      [
+        7,
+        11.0,
+        7.0
+      ],
+      [
+        8,
+        9.0,
+        8.0
+      ],
+      [
+        9,
+        12.0,
+        7.0
+      ],
+      [
+        10,
+        10.0,
+        7.0
+      ]
+    ],
+    "group": "nn_sim",
+    "codec": "RS",
+    "algorithm": "BBS"
+  },
+  "rs_nn_ensemble": {
+    "top_key": "ms_nano_176_rnn",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 13.3,
+    "without_sd": 1.4181364924121764,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 9.0,
+    "with_sd": 0.816496580927726,
+    "complete_pairs": 10,
+    "paired_diff": 4.3,
+    "rel_reduction_pct": 32.330827067669176,
+    "ci_95": [
+      3.5,
+      5.4
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        11.0,
+        8.0
+      ],
+      [
+        2,
+        14.0,
+        10.0
+      ],
+      [
+        3,
+        14.0,
+        9.0
+      ],
+      [
+        4,
+        12.0,
+        9.0
+      ],
+      [
+        5,
+        14.0,
+        8.0
+      ],
+      [
+        6,
+        12.0,
+        9.0
+      ],
+      [
+        7,
+        16.0,
+        8.0
+      ],
+      [
+        8,
+        13.0,
+        9.0
+      ],
+      [
+        9,
+        14.0,
+        10.0
+      ],
+      [
+        10,
+        13.0,
+        10.0
+      ]
+    ],
+    "group": "nn_sim",
+    "codec": "RS",
+    "algorithm": "Ensemble"
+  },
+  "rs_nn_nwa": {
+    "top_key": "ms_nano_176_rnn",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 14.5,
+    "without_sd": 1.6499158227686108,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 9.2,
+    "with_sd": 0.7888106377466154,
+    "complete_pairs": 10,
+    "paired_diff": 5.3,
+    "rel_reduction_pct": 36.55172413793104,
+    "ci_95": [
+      4.5,
+      6.2
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        13.0,
+        8.0
+      ],
+      [
+        2,
+        17.0,
+        10.0
+      ],
+      [
+        3,
+        17.0,
+        9.0
+      ],
+      [
+        4,
+        13.0,
+        9.0
+      ],
+      [
+        5,
+        14.0,
+        8.0
+      ],
+      [
+        6,
+        14.0,
+        9.0
+      ],
+      [
+        7,
+        16.0,
+        10.0
+      ],
+      [
+        8,
+        13.0,
+        9.0
+      ],
+      [
+        9,
+        15.0,
+        10.0
+      ],
+      [
+        10,
+        13.0,
+        10.0
+      ]
+    ],
+    "group": "nn_sim",
+    "codec": "RS",
+    "algorithm": "POA/NWA"
+  },
+  "ldpc_nn_bbs": {
+    "top_key": "ms_nano_176_rnn",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 11.4,
+    "without_sd": 0.699205898780101,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 9.0,
+    "with_sd": 0.9428090415820634,
+    "complete_pairs": 10,
+    "paired_diff": 2.4,
+    "rel_reduction_pct": 21.05263157894737,
+    "ci_95": [
+      1.5,
+      3.1
+    ],
+    "wins": 9,
+    "ties": 0,
+    "losses": 1,
+    "pairs": [
+      [
+        1,
+        12.0,
+        8.0
+      ],
+      [
+        2,
+        12.0,
+        9.0
+      ],
+      [
+        3,
+        11.0,
+        8.0
+      ],
+      [
+        4,
+        11.0,
+        9.0
+      ],
+      [
+        5,
+        11.0,
+        9.0
+      ],
+      [
+        6,
+        12.0,
+        10.0
+      ],
+      [
+        7,
+        10.0,
+        11.0
+      ],
+      [
+        8,
+        11.0,
+        9.0
+      ],
+      [
+        9,
+        12.0,
+        9.0
+      ],
+      [
+        10,
+        12.0,
+        8.0
+      ]
+    ],
+    "group": "nn_sim",
+    "codec": "LDPC",
+    "algorithm": "BBS"
+  },
+  "ldpc_nn_ensemble": {
+    "top_key": "ms_nano_176_rnn",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 16.2,
+    "without_sd": 2.7406406388125952,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 12.0,
+    "with_sd": 1.563471919941143,
+    "complete_pairs": 10,
+    "paired_diff": 4.2,
+    "rel_reduction_pct": 25.925925925925924,
+    "ci_95": [
+      2.6,
+      6.2
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        21.0,
+        10.0
+      ],
+      [
+        2,
+        15.0,
+        13.0
+      ],
+      [
+        3,
+        14.0,
+        11.0
+      ],
+      [
+        4,
+        14.0,
+        10.0
+      ],
+      [
+        5,
+        20.0,
+        15.0
+      ],
+      [
+        6,
+        14.0,
+        12.0
+      ],
+      [
+        7,
+        16.0,
+        13.0
+      ],
+      [
+        8,
+        14.0,
+        13.0
+      ],
+      [
+        9,
+        19.0,
+        11.0
+      ],
+      [
+        10,
+        15.0,
+        12.0
+      ]
+    ],
+    "group": "nn_sim",
+    "codec": "LDPC",
+    "algorithm": "Ensemble"
+  },
+  "ldpc_nn_nwa": {
+    "top_key": "ms_nano_176_rnn",
+    "all_finished": true,
+    "software_errors": 0,
+    "without_completed": 10,
+    "without_expected": 10,
+    "without_no_success": 0,
+    "without_mean": 19.4,
+    "without_sd": 6.3456021516217564,
+    "with_completed": 10,
+    "with_expected": 10,
+    "with_no_success": 0,
+    "with_mean": 12.3,
+    "with_sd": 1.636391694484477,
+    "complete_pairs": 10,
+    "paired_diff": 7.1,
+    "rel_reduction_pct": 36.59793814432989,
+    "ci_95": [
+      3.5,
+      11.4
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 0,
+    "pairs": [
+      [
+        1,
+        29.0,
+        10.0
+      ],
+      [
+        2,
+        16.0,
+        13.0
+      ],
+      [
+        3,
+        14.0,
+        11.0
+      ],
+      [
+        4,
+        15.0,
+        10.0
+      ],
+      [
+        5,
+        21.0,
+        15.0
+      ],
+      [
+        6,
+        23.0,
+        14.0
+      ],
+      [
+        7,
+        16.0,
+        13.0
+      ],
+      [
+        8,
+        14.0,
+        13.0
+      ],
+      [
+        9,
+        31.0,
+        12.0
+      ],
+      [
+        10,
+        15.0,
+        12.0
+      ]
+    ],
+    "group": "nn_sim",
+    "codec": "LDPC",
+    "algorithm": "POA/NWA"
+  }
+}

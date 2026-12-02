@@ -1,0 +1,41 @@
+panel,pool,algorithm,source_suite,run,without_anchors_cov,with_anchors_cov,diff_without_minus_with,relative_reduction_pct,without_anchors_recovered,with_anchors_recovered
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,1,17.0,13.0,4.0,23.5294,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,2,18.0,14.0,4.0,22.2222,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,3,17.0,12.0,5.0,29.4118,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,4,16.0,13.0,3.0,18.75,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,5,15.0,13.0,2.0,13.3333,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,6,17.0,13.0,4.0,23.5294,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,7,18.0,13.0,5.0,27.7778,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,8,18.0,14.0,4.0,22.2222,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,9,19.0,14.0,5.0,26.3158,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),BBS,real_rs_bbs,10,18.0,13.0,5.0,27.7778,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,1,26.0,16.0,10.0,38.4615,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,2,34.0,17.0,17.0,50.0,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,3,30.0,19.0,11.0,36.6667,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,4,29.0,16.0,13.0,44.8276,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,5,24.0,17.0,7.0,29.1667,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,6,27.0,17.0,10.0,37.037,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,7,28.0,16.0,12.0,42.8571,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,8,27.0,18.0,9.0,33.3333,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,9,25.0,18.0,7.0,28.0,1/1,1/1
+a,Original real Nanopore RS (~9.55% edit rate),Ensemble,real_rs_ensemble,10,31.0,16.0,15.0,48.3871,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,1,13.0,9.0,4.0,30.7692,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,2,13.0,9.0,4.0,30.7692,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,3,12.0,9.0,3.0,25.0,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,4,12.0,11.0,1.0,8.3333,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,5,13.0,9.0,4.0,30.7692,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,6,12.0,10.0,2.0,16.6667,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,7,12.0,11.0,1.0,8.3333,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,8,11.0,10.0,1.0,9.0909,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,9,12.0,10.0,2.0,16.6667,1/1,1/1
+b,5.41%-matched real Nanopore RS,BBS,real_matched_rs_bbs,10,12.0,10.0,2.0,16.6667,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,1,14.0,11.0,3.0,21.4286,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,2,14.0,10.0,4.0,28.5714,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,3,13.0,12.0,1.0,7.6923,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,4,14.0,11.0,3.0,21.4286,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,5,14.0,11.0,3.0,21.4286,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,6,16.0,11.0,5.0,31.25,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,7,15.0,12.0,3.0,20.0,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,8,13.0,11.0,2.0,15.3846,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,9,13.0,10.0,3.0,23.0769,1/1,1/1
+b,5.41%-matched real Nanopore RS,Ensemble,real_matched_rs_ensemble,10,15.0,13.0,2.0,13.3333,1/1,1/1

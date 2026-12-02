@@ -1,0 +1,17 @@
+panel,dataset,series,n_clusters,strand_len,non_anchor_pos_acc_pct,exact_strand_pct,invalid_erasure_pct,peak_pos_err_pct,peak_pos_bp,mean_non_anchor_err_pct
+a,ms_nanopore_110,bma_without,1000,110,89.4853,64.3,0.0,22.400,105,10.515
+a,ms_nanopore_110,bma_with,1000,110,94.652,68.7,0.0,12.200,107,5.348
+a,ms_nanopore_110,dbma_without,1000,110,94.8167,65.2,0.0,12.300,55,5.183
+a,ms_nanopore_110,dbma_with,1000,110,97.2108,68.7,0.0,6.600,83,2.789
+a,ms_nanopore_110,poa_without,1000,110,97.5382,87.3,0.0,3.900,65,2.462
+a,ms_nanopore_110,poa_with,1000,110,98.8824,89.7,0.0,1.800,92,1.118
+a,ms_nanopore_110,bbs_without,1000,110,99.1549,95.5,0.0,1.700,62,0.845
+a,ms_nanopore_110,bbs_with,1000,110,99.6608,97.0,0.1,0.800,76,0.339
+b,real_rs_176,dbma_without,765,176,80.172,14.5098,0.0,35.163,80,19.828
+b,real_rs_176,dbma_with,765,176,90.9399,19.085,0.0,19.739,131,9.060
+b,real_rs_176,poa_without,765,176,88.4314,41.8301,0.0,16.601,103,11.569
+b,real_rs_176,poa_with,765,176,95.7968,50.5882,0.0,6.797,138,4.203
+b,real_rs_176,ensemble_without,765,176,89.1106,44.0523,0.0,15.686,91,10.889
+b,real_rs_176,ensemble_with,765,176,96.0815,53.0719,0.0,6.405,138,3.918
+b,real_rs_176,bbs_without,765,176,86.76,58.3007,5.8824,16.471,106,13.240
+b,real_rs_176,bbs_with,765,176,96.4932,65.7516,1.4379,4.967,135,3.507

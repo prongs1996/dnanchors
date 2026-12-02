@@ -1,0 +1,19 @@
+{
+  "source_directory": "third_party/bbs",
+  "upstream_source_sha256": {
+    "src/types.rs": "12f76663565032bbb585675ea2dfd89322ea7bd098f8ef35649e89167ec0e18d",
+    "src/main.rs": "fe4952f992f957ba9f5c84910c6ea4233ecde080dd100ab6471d81f3fc77bce6",
+    "src/markov_chain.rs": "9a95f0e007c263a43bee835ec10b7067180deb53599cf18375d590e4456191d9",
+    "src/lib.rs": "18c723d8000a4b66d5a3528b4806ff5538f4576a572d5f91952675cedeef197d",
+    "src/cmdline.rs": "18992db9a6f421440e8b8e2c21713f12813c157fb72b62a250f4326e6d552ec3",
+    "src/seeding.rs": "bab0927e07b188dd5cf849d64dd0545df9110d1dc4567f5c88603eac7c61a106",
+    "src/consensus.rs": "7e16ec8655948f1a1a2b8132edd4d79770492d6d67dd90c8c07db22398350374",
+    "Cargo.toml": "ad6be2a1a23ada0bebcd8e9a14bd1a3f2acd6da2103137e73603f090750069b3",
+    "Cargo.lock": "4b0bd803db7834a8aab4b1e9ce9a6fc784b99e0bb25247b23dfb99265c7bf177"
+  },
+  "patches": [
+    "lexicographically smallest equal-score consensus",
+    "stable confidence summation",
+    "correct u64 k-mer mask at k=64"
+  ]
+}

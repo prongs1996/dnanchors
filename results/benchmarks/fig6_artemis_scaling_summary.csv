@@ -1,0 +1,9 @@
+pool_size_N,n_blocks,payload_bytes,algorithm,n_runs,without_anchors_mean_cov,without_anchors_sd,with_anchors_mean_cov,with_anchors_sd,paired_diff_mean_cov,relative_reduction_pct,mean_anchor_split_rate_pct,mean_cluster_time_s,mean_recon_time_s,anchors_wins,ties,without_anchors_wins
+255,1,8400,BBS,5,9.6,1.342,8.0,0.707,1.6,16.67,99.989,0.066,0.077,4,1,0
+255,1,8400,Ensemble,5,14.0,1.871,8.8,0.447,5.2,37.14,99.973,0.066,0.09,5,0,0
+2040,8,67200,BBS,5,10.6,1.14,8.4,0.894,2.2,20.75,99.976,0.249,0.441,5,0,0
+2040,8,67200,Ensemble,5,14.0,1.414,10.2,0.837,3.8,27.14,99.978,0.279,0.224,5,0,0
+5100,20,168000,BBS,5,10.2,0.447,8.0,0.0,2.2,21.57,99.98,0.673,0.958,5,0,0
+5100,20,168000,Ensemble,5,15.4,1.14,9.8,0.447,5.6,36.36,99.98,0.705,0.447,5,0,0
+10200,40,336000,BBS,5,10.0,0.707,8.4,0.548,1.6,16.0,99.979,1.364,5.448,5,0,0
+10200,40,336000,Ensemble,5,16.2,0.837,10.8,0.837,5.4,33.33,99.979,1.489,0.916,5,0,0

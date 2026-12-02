@@ -1,0 +1,115 @@
+--- original/src/markov_chain.rs
++++ patched/src/markov_chain.rs
+@@ -329,7 +329,7 @@
+ 
+         let (seq, best_score) = joint_scores
+             .iter()
+-            .max_by(|a, b| a.1.partial_cmp(b.1).unwrap())
++            .max_by(|a, b| a.1.partial_cmp(b.1).unwrap().then_with(|| b.0.cmp(a.0)))
+             .map(|(sequence, score)| (sequence.clone(), *score))
+             .unwrap_or_else(|| (String::new(), 0.0));
+ 
+@@ -337,7 +337,9 @@
+         let confidence = if joint_scores.is_empty() {
+             0.0
+         } else {
+-            let exp_sum: f64 = joint_scores.values().map(|&score| (score - best_score).exp()).sum();
++            let mut ordered_scores: Vec<_> = joint_scores.iter().collect();
++            ordered_scores.sort_by(|a, b| a.0.cmp(b.0));
++            let exp_sum: f64 = ordered_scores.iter().map(|(_, score)| (**score - best_score).exp()).sum();
+             if exp_sum == 0.0 {
+                 0.0
+             } else {
+--- original/src/seeding.rs
++++ patched/src/seeding.rs
+@@ -86,9 +86,9 @@
+             let nuc2 = (nuc >> 1) & 1;
+             let nuc3 = (nuc >> 2) & 1;
+ 
+-            let next_seq1 = ((self.seq1 << 1) | nuc1) & ((1 << self.k) - 1);
+-            let next_seq2 = ((self.seq2 << 1) | nuc2) & ((1 << self.k) - 1);
+-            let next_seq3 = ((self.seq3 << 1) | nuc3) & ((1 << self.k) - 1);
++            let next_seq1 = ((self.seq1 << 1) | nuc1) & (u64::MAX >> (64 - self.k));
++            let next_seq2 = ((self.seq2 << 1) | nuc2) & (u64::MAX >> (64 - self.k));
++            let next_seq3 = ((self.seq3 << 1) | nuc3) & (u64::MAX >> (64 - self.k));
+ 
+             next_kmers.push(KMer {
+                 k: self.k,
+@@ -139,9 +139,9 @@
+             let nuc2 = (nuc >> 1) & 1;
+             let nuc3 = (nuc >> 2) & 1;
+ 
+-            let next_seq1 = ((self.seq1 << 1) | nuc1) & ((1 << self.k) - 1);
+-            let next_seq2 = ((self.seq2 << 1) | nuc2) & ((1 << self.k) - 1);
+-            let next_seq3 = ((self.seq3 << 1) | nuc3) & ((1 << self.k) - 1);
++            let next_seq1 = ((self.seq1 << 1) | nuc1) & (u64::MAX >> (64 - self.k));
++            let next_seq2 = ((self.seq2 << 1) | nuc2) & (u64::MAX >> (64 - self.k));
++            let next_seq3 = ((self.seq3 << 1) | nuc3) & (u64::MAX >> (64 - self.k));
+ 
+             next_kmers.push(KMer {
+                 k: self.k,
+@@ -167,9 +167,9 @@
+             let nuc2 = (nuc >> 1) & 1;
+             let nuc3 = (nuc >> 2) & 1;
+ 
+-            let prev_seq1 = ((self.seq1 >> 1) | (nuc1 << (self.k - 1))) & ((1 << self.k) - 1);
+-            let prev_seq2 = ((self.seq2 >> 1) | (nuc2 << (self.k - 1))) & ((1 << self.k) - 1);
+-            let prev_seq3 = ((self.seq3 >> 1) | (nuc3 << (self.k - 1))) & ((1 << self.k) - 1);
++            let prev_seq1 = ((self.seq1 >> 1) | (nuc1 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
++            let prev_seq2 = ((self.seq2 >> 1) | (nuc2 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
++            let prev_seq3 = ((self.seq3 >> 1) | (nuc3 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
+ 
+             prev_kmers.push(KMer {
+                 k: self.k,
+@@ -191,9 +191,9 @@
+         let nuc2 = ((END_MARKER >> 1) & 1) as u64;
+         let nuc3 = ((END_MARKER >> 2) & 1) as u64;
+ 
+-        let next_seq1 = ((self.seq1 << 1) | nuc1) & ((1 << self.k) - 1);
+-        let next_seq2 = ((self.seq2 << 1) | nuc2) & ((1 << self.k) - 1);
+-        let next_seq3 = ((self.seq3 << 1) | nuc3) & ((1 << self.k) - 1);
++        let next_seq1 = ((self.seq1 << 1) | nuc1) & (u64::MAX >> (64 - self.k));
++        let next_seq2 = ((self.seq2 << 1) | nuc2) & (u64::MAX >> (64 - self.k));
++        let next_seq3 = ((self.seq3 << 1) | nuc3) & (u64::MAX >> (64 - self.k));
+ 
+         KMer {
+             k: self.k,
+@@ -211,9 +211,9 @@
+         let nuc2 = (nuc_f >> 1) & 1;
+         let nuc3 = (nuc_f >> 2) & 1;
+ 
+-        self.seq1 = ((self.seq1 << 1) | nuc1) & ((1 << self.k) - 1);
+-        self.seq2 = ((self.seq2 << 1) | nuc2) & ((1 << self.k) - 1);
+-        self.seq3 = ((self.seq3 << 1) | nuc3) & ((1 << self.k) - 1);
++        self.seq1 = ((self.seq1 << 1) | nuc1) & (u64::MAX >> (64 - self.k));
++        self.seq2 = ((self.seq2 << 1) | nuc2) & (u64::MAX >> (64 - self.k));
++        self.seq3 = ((self.seq3 << 1) | nuc3) & (u64::MAX >> (64 - self.k));
+     }
+ 
+     pub fn prev_kmers(&self) -> Vec<KMer> {
+@@ -225,9 +225,9 @@
+             let nuc2 = (nuc >> 1) & 1;
+             let nuc3 = (nuc >> 2) & 1;
+ 
+-            let prev_seq1 = ((self.seq1 >> 1) | (nuc1 << (self.k - 1))) & ((1 << self.k) - 1);
+-            let prev_seq2 = ((self.seq2 >> 1) | (nuc2 << (self.k - 1))) & ((1 << self.k) - 1);
+-            let prev_seq3 = ((self.seq3 >> 1) | (nuc3 << (self.k - 1))) & ((1 << self.k) - 1);
++            let prev_seq1 = ((self.seq1 >> 1) | (nuc1 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
++            let prev_seq2 = ((self.seq2 >> 1) | (nuc2 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
++            let prev_seq3 = ((self.seq3 >> 1) | (nuc3 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
+ 
+             prev_kmers.push(KMer {
+                 k: self.k,
+@@ -262,9 +262,9 @@
+         let nuc2 = ((END_MARKER >> 1) & 1) as u64;
+         let nuc3 = ((END_MARKER >> 2) & 1) as u64;
+ 
+-        let prev_seq1 = ((self.seq1 >> 1) | (nuc1 << (self.k - 1))) & ((1 << self.k) - 1);
+-        let prev_seq2 = ((self.seq2 >> 1) | (nuc2 << (self.k - 1))) & ((1 << self.k) - 1);
+-        let prev_seq3 = ((self.seq3 >> 1) | (nuc3 << (self.k - 1))) & ((1 << self.k) - 1);
++        let prev_seq1 = ((self.seq1 >> 1) | (nuc1 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
++        let prev_seq2 = ((self.seq2 >> 1) | (nuc2 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
++        let prev_seq3 = ((self.seq3 >> 1) | (nuc3 << (self.k - 1))) & (u64::MAX >> (64 - self.k));
+ 
+         KMer {
+             k: self.k,

@@ -1,0 +1,34 @@
+{
+  "seq2seq_176_cov10": {
+    "dbma": {
+      "baseline_acc_pct": 99.198,
+      "one_8bp_acc_pct": 99.267,
+      "two_4bp_acc_pct": 99.272,
+      "baseline_exact_pct": 54.51,
+      "one_8bp_exact_pct": 53.33,
+      "two_4bp_exact_pct": 52.94
+    },
+    "poa": {
+      "baseline_acc_pct": 99.766,
+      "one_8bp_acc_pct": 99.757,
+      "two_4bp_acc_pct": 99.76,
+      "baseline_exact_pct": 81.96,
+      "one_8bp_exact_pct": 81.18,
+      "two_4bp_exact_pct": 81.96
+    },
+    "ensemble": {
+      "baseline_acc_pct": 99.791,
+      "one_8bp_acc_pct": 99.806,
+      "two_4bp_acc_pct": 99.813,
+      "baseline_exact_pct": 82.35,
+      "one_8bp_exact_pct": 84.71,
+      "two_4bp_exact_pct": 84.71
+    },
+    "localization": {
+      "one_8bp_split_rate_pct": 100.0,
+      "one_8bp_unique_best_pct": 91.06,
+      "two_4bp_unique_best_anc1_pct": 75.22,
+      "two_4bp_unique_best_anc2_pct": 81.49
+    }
+  }
+}

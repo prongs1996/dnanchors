@@ -1,0 +1,33 @@
+{
+  "ms_nano_176_rnn": {
+    "without-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 19.4,
+      "sample_sd_across_run_means": 6.3456021516217564
+    },
+    "with-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 12.3,
+      "sample_sd_across_run_means": 1.636391694484477
+    },
+    "paired_difference": {
+      "complete_pairs": 10,
+      "mean_without_minus_with": 7.1,
+      "relative_reduction_pct": 36.59793814432989,
+      "bootstrap_95pct_ci": [
+        3.5,
+        11.4
+      ],
+      "scope": "Paired Seq2seqRNN-176 simulated read/noise variation (LDPC equal-budget design)"
+    },
+    "all_requested_searches_finished": true
+  }
+}

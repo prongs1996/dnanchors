@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Compiled native artifacts (rebuilt cleanly via ./setup.sh)
+build/
+third_party/bbs/target/
+
+# Experiment scratch & fresh re-run outputs
+outputs/
+*.log
+*.tmp
+.lock
+.build.lock
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

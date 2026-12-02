@@ -1,0 +1,33 @@
+{
+  "ms_nano_176_rnn": {
+    "without-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 10.4,
+      "sample_sd_across_run_means": 1.0749676997731399
+    },
+    "with-anchors": {
+      "completed_searches": 10,
+      "expected_searches": 10,
+      "searches_with_no_tested_success": 0,
+      "complete_run_means": 10,
+      "expected_runs": 10,
+      "mean_coverage": 7.7,
+      "sample_sd_across_run_means": 0.6749485577105528
+    },
+    "paired_difference": {
+      "complete_pairs": 10,
+      "mean_without_minus_with": 2.7,
+      "relative_reduction_pct": 25.96153846153846,
+      "bootstrap_95pct_ci": [
+        1.9,
+        3.5
+      ],
+      "scope": "Paired Seq2seqRNN-176 simulated read/noise variation (RS equal-budget design)"
+    },
+    "all_requested_searches_finished": true
+  }
+}

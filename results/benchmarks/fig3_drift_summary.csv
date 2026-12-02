@@ -1,0 +1,3 @@
+dataset,mean_drift_bp,sd_drift_bp,p95_abs_drift_bp,p99_abs_drift_bp
+real_rs_anchored,-1.663,5.287,9.0,28.0
+nn_176_anchored,-0.235,3.341,5.0,8.0
